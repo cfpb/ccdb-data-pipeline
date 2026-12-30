@@ -5,7 +5,7 @@ import io
 import sys
 from itertools import count
 
-import orjson
+import meteorjson as orjson
 
 # -----------------------------------------------------------------------------
 # Unicode CSV Iterator
